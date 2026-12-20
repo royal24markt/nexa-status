@@ -1,0 +1,11 @@
+# Local credentials and backup copies
+.env
+.env.*
+.env-*
+.env~
+.env *
+.envrc.local
+.dev.vars
+.dev.vars.*
+!.env.example
+!.dev.vars.example
