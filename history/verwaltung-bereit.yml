@@ -1,7 +1,7 @@
 url: https://verwaltung.nexa-markt.de/api/ready
-status: up
-code: 200
-responseTime: 390
-lastUpdated: 2026-12-20T23:09:02.476Z
+status: down
+code: 503
+responseTime: 401
+lastUpdated: 2026-12-21T00:55:49.076Z
 startTime: 2026-11-16T13:05:36.003Z
 generator: Upptime <https://github.com/upptime/upptime>
