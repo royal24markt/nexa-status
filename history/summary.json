@@ -4,19 +4,20 @@
     "url": "https://haendler.nexa-markt.de/api/ready",
     "icon": "https://icons.duckduckgo.com/ip3/haendler.nexa-markt.de.ico",
     "slug": "haendler-bereit",
-    "status": "down",
-    "uptime": "99.52%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.26%",
-    "uptimeYear": "99.52%",
-    "time": 618,
-    "timeDay": 2824,
-    "timeWeek": 1104,
+    "status": "up",
+    "uptime": "99.51%",
+    "uptimeDay": "99.65%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "99.24%",
+    "uptimeYear": "99.51%",
+    "time": 619,
+    "timeDay": 2100,
+    "timeWeek": 1053,
     "timeMonth": 665,
-    "timeYear": 618,
+    "timeYear": 619,
     "dailyMinutesDown": {
-      "2026-12-21": 326
+      "2026-12-21": 326,
+      "2027-01-02": 5
     }
   },
   {
