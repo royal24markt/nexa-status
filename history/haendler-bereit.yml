@@ -1,7 +1,7 @@
 url: https://haendler.nexa-markt.de/api/ready
-status: down
-code: 503
-responseTime: 5262
-lastUpdated: 2027-01-02T04:32:36.552Z
+status: up
+code: 200
+responseTime: 651
+lastUpdated: 2027-01-02T04:37:41.680Z
 startTime: 2026-11-16T13:05:34.481Z
 generator: Upptime <https://github.com/upptime/upptime>
